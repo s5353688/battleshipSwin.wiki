@@ -5,7 +5,8 @@ Also this is first draft, let me know if i missed anything.
 
 
 1. Indentation.
-All programmers must indent their code so that it can be read easily by the other programmers in the group.
+All programmers must indent their code, using 'tab' indentation, so that it can be read easily by the other programmers in the group.
+
 
 2. Comments.
 Comments should be included in all code written by the programmers working on this project. At a minimum comments will be included in.
