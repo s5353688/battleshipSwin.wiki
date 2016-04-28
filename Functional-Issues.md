@@ -10,4 +10,6 @@ Fixed, ready for testing.
 Ref: Deployment controller line 77.
 Chris 21/4
 
+**3. The game does not provide confirmation on the difficulty setting you've selected. Is the game really set to Easy, Medium or Hard??**
+
 We are presently working to resolve these issues.
