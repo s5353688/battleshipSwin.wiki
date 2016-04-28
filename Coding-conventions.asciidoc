@@ -5,8 +5,7 @@ Also this is first draft, let me know if i missed anything.
 
 
 1. Indentation.
-All programmers must indent their code, using 'tab' indentation, so that it can be read easily by the other programmers in the group.
-
+All programmers must indent their code so that it can be read easily by the other programmers in the group.
 
 2. Comments.
 Comments should be included in all code written by the programmers working on this project. At a minimum comments will be included in.
@@ -23,4 +22,14 @@ Comments should be included in all code written by the programmers working on th
 All code deliverables should be tested and tests should be documented before submission. Programmers should adhere to any vitrification procedures required.
 
 4.Naming Conventions
-We’ll use the normal C# conventions, so camel case, under scores before class fields, camel case with starting capitals with methods, add “a” for variable for arguments (capital the next letter, a rep argument), “g” for global variables but don’t worry about local variable “l”, every variable should have a distinct name that descries exactly what it is.
+Firstly use descriptive and semantic names eg. for a 'aircraft carrier image' use this full name with the use of the chosen below conventions. Don't name it 'accim' or 'accIm'or 'boat3'. Good examples of are "aircraftCarrierImage" or "image_aircraftCarrier"
+This is where a choice must be made as a group. I will present some options and a decision will be made at next group meeting. Note: Most likely a combination of the optionss will be used, please think about it before the meeting.
+
+Option 1:
+-Camel case: With methods objects and global variables starting with a capital and local variables staring lowercase.
+
+Option 2: 
+-Snake case: With methods objects starting with a capital, global variables starting with a '_' and local variables staring lowercase.
+
+Option 3:
+-First letter labels: 'g' for global variables, 'l' for local variables, 'a' for arguments. To be used in tandem with either option 1 or 2.
